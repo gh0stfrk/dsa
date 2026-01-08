@@ -7,10 +7,43 @@ Big O notation measures algorithm efficiency by describing how performance scale
 - **Optimization:** Guides developers in improving code efficiency.
 
 
+### Common Types of Big O Notations
 
-# How to calculate Big O
+<div style="text-align: center;">
+    <img src="../img/bigOChart.png" alt="Big O Chart">
+    <p><em>Figure 1: Big O complexity comparison chart</em></p>
+</div>
 
-## 1. Constant Time - O(1)
+
+- **O(1) - Constant Time:** Execution time remains constant regardless of input size.
+- **O(log n) - Logarithmic Time:** Execution time grows logarithmically with input size.
+- **O(n) - Linear Time:** Execution time grows linearly with input size.
+- **O(n²) - Quadratic Time:** Execution time grows quadratically with input size
+
+### Detailed Chart 
+<div style="text-align: center;">
+    <img src="../img/detailed-chart.png" alt="Detailed Big O Chart">
+    <p><em>Figure 2: Detailed Big O complexity comparison chart</em></p>
+</div>
+
+**Complexity classes:**
+
+- **O(1)** – Executes in constant time regardless of input size.
+- **O(log n)** – Reduces the problem size by a constant factor each step.
+- **O(√n)** – Grows with the square root of the input, common in divisor-based logic.
+- **O(n)** – Processes each input element exactly once.
+- **O(n log n)** – Linear work combined with logarithmic division of the problem.
+- **O(n²)** – Compares or processes every pair of elements.
+- **O(n³)** – Uses three nested passes over the same input.
+- **O(nᵏ)** – Polynomial-time algorithm with k nested iterations.
+- **O(2ⁿ)** – Doubles the number of operations for every additional input element.
+- **O(3ⁿ)** – Explores three recursive branches per input element.
+- **O(kⁿ)** – General exponential growth with k possible choices per step.
+- **O(n!)** – Evaluates all permutations of the input elements.
+
+# Code Examples
+
+### 1. Constant Time - O(1)
 ```javascript
 function getFirst(arr) {
     return arr[0];
@@ -20,7 +53,7 @@ function getFirst(arr) {
 
 **Space Complexity:** O(1) - No extra space needed
 
-## 2. Linear Time - O(n)
+### 2. Linear Time - O(n)
 ```javascript
 function findMax(arr) {
     let max = arr[0];
@@ -34,7 +67,7 @@ function findMax(arr) {
 
 **Space Complexity:** O(1) - Only using one variable
 
-## 3. Quadratic Time - O(n²)
+### 3. Quadratic Time - O(n²)
 ```javascript
 function bubbleSort(arr) {
     for (let i = 0; i < arr.length; i++) {
@@ -51,7 +84,7 @@ function bubbleSort(arr) {
 
 **Space Complexity:** O(1) - Sorting in place
 
-## 4. Logarithmic Time - O(log n)
+### 4. Logarithmic Time - O(log n)
 ```javascript
 function binarySearch(arr, target) {
     let left = 0, right = arr.length - 1;
@@ -67,18 +100,3 @@ function binarySearch(arr, target) {
 **Time Complexity:** O(log n) - Halves search space each iteration
 
 **Space Complexity:** O(1) - Only using a few variables
-
-## 5. Linear Space - O(n)
-```javascript
-function reverseArray(arr) {
-    let result = [];
-    for (let i = arr.length - 1; i >= 0; i--) {
-        result.push(arr[i]);
-    }
-    return result;
-}
-```
-**Time Complexity:** O(n) - Single loop through array
-
-**Space Complexity:** O(n) - Creating new array of same size
-
