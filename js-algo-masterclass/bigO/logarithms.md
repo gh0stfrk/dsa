@@ -9,3 +9,9 @@ This represents the number of times you can divide n by 2 until you reach 1. For
 - log₂(16) = 4, because 16 / 2 / 2 / 2 / 2 = 1
 
 It can also be represented as 2^k = n, where k is the number of times you can divide n by 2.
+
+
+<div style="text-align: center;">
+    <img src="../img/logs.png" alt="Log">
+    <p><em>Figure 1 : Logarithmic relationship with exponents</em></p>
+</div>
