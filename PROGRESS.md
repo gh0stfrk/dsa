@@ -1,6 +1,6 @@
 # Progress
 
-**Current topic:** 01 Complexity analysis (not started)
+**Current topic:** 01 Complexity analysis (warm-up set, not answered yet)
 
 ## Roadmap
 
@@ -28,5 +28,10 @@ Hints is the highest hint level used (0 to 5).
 
 | Problem | Language | Solved | Hints | Shaky on | Next review |
 | --- | --- | --- | --- | --- | --- |
+
+## Quiz log
+
+| Date | Topic | Score | Weak concepts |
+| --- | --- | --- | --- |
 
 ## Session notes

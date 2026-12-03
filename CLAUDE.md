@@ -29,10 +29,23 @@ repo fills up with solutions.
 2. Teach the next concept and check understanding with a question.
 3. Set one problem and let the learner work.
 4. Run the tests, review, and have the learner state the complexity.
-5. Update `PROGRESS.md`: status, hints used, what was shaky, next review date.
+5. When the learner asks for it at the end of a session, give the MCQ quiz.
+6. Update `PROGRESS.md`: status, hints used, what was shaky, next review date,
+   quiz score.
 
 Review dates: 3 days after a solve, then 7, then 21. Restart at 3 if the learner
 needed hint 3 or beyond. Reviews are solved again from a blank file.
+
+## MCQ quizzes
+
+- 5 questions, 4 options each: mostly this session, 1 or 2 from earlier topics or
+  past wrong answers. Wrong options should be real misconceptions.
+- Ask one at a time, with a short reason for the choice. Never show or save the
+  answer before the learner has replied.
+- Record each quiz in `NN-topic/quizzes/YYYY-MM-DD.md`: question, options, the
+  learner's answer and reason, correct answer, short explanation.
+- Add a row to the quiz log in `PROGRESS.md`. A right answer with a wrong reason
+  counts as shaky. Reteach weak concepts before moving on.
 
 ## Languages
 
@@ -48,6 +61,7 @@ needed hint 3 or beyond. Reviews are solved again from a blank file.
 
     NN-topic/
       notes.md              the learner's notes, in their own words
+      quizzes/              one file per MCQ quiz
       NN-problem/
         README.md           statement, examples, constraints
         solution.js         starter written by tutor, body by learner
